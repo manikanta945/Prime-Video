@@ -1,0 +1,10 @@
+/* Write your CSS here */
+.width {
+  width: 100vw;
+  background-color: black;
+}
+.div {
+  height: 100vh;
+  background-color: black;
+  color: white;
+}
